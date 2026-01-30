@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+/* Body */
+body {
+  background: #121212;
+  color: white;
+  text-align: center;
+}
+/* title */
+.title {
+  margin: 30px 0;
+  color: #00f2fe;
+}
+/* day box */
+.day-box {
+  background: #1f1f1f;
+  width: 300px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px #00f2fe;
+}
+/* .routine */
+.routine {
+  margin: 40px 0;
+  h2{
+    color: #00f2fe;
+  }
+}
+.routine-list {
+  max-width: 400px;
+  margin: auto;
+}
+/* task  */
+.task {
+  background:#222;
+  margin:15px 0;
+  padding:15px;
+  border-radius:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  transition:0.3s;
+}
+.task:hover{
+    background: #00f2fe;
+    color: black;
+    transform: scale(1.05);
+}
+/* .Motivation */
+.Motivation{
+    background: #1f1f1f;
+    padding: 25px;
+    margin: 40px 20px ;
+    border-radius: 15px;
+}
+/* Footer */
+footer{
+    margin-top: 30px ;
+    padding: 15px;
+    background: #000;
+    color: gray;
+}
